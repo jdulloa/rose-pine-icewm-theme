@@ -1,0 +1,94 @@
+ThemeName="BlueIce"
+ThemeDescription="Minimalistic, flat theme for IceWM"
+ThemeAuthor="missTell | name@domain.com"
+License="GPL"
+Look=flat
+
+TitleBarHeight=27
+TitleBarCentered=1
+TitleBarJustify=54
+RolloverButtonsSupported=1
+ShowMenuButtonIcon=0		# Show application icon on menuButton
+
+TitleButtonsRight="xmi"
+TitleButtonsSupported="xmis"
+
+BorderSizeX=1
+BorderSizeY=1
+DlgBorderSizeX=1
+DlgBorderSizeY=1
+
+MenuIconSize=22			# Menu
+SmallIconSize=24		# Taskbar & Titlebar. Taskbar height = height of linux.xpm. Titlebar height = TitleBarHeight in *.theme
+LargeIconSize=32		# Quickswitch window
+HugeIconSize=48			# ?  Cannot identify what it applies to
+
+Gradients="menusel.xpm taskbarbg.xpm taskbuttonactive.xpm taskbuttonminimized.xpm"
+
+ColorNormalBorder="#3c3b37"
+ColorActiveBorder="#3c3b37"
+
+ColorNormalTitleBar="#3c3b37"
+ColorNormalTitleBarText="#807d78"
+ColorActiveTitleBar="#3c3b37"
+ColorActiveTitleBarText="#dfdbd2"
+
+ColorNormalMenu="#3c3b37"
+ColorActiveMenuItem="#3c3b37"
+ColorNormalMenuItemText="#dfdbd2"
+ColorActiveMenuItemText="#ffffff"
+ColorDisabledMenuItemText="#7A7A7A"
+
+ColorMoveSizeStatus="black"
+ColorMoveSizeStatusText="white"
+
+PagerShowBorders=1
+ColorDefaultTaskBar="#3c3b37"
+ColorNormalTaskBarApp="#3c3b37"
+ColorNormalTaskBarAppText="#dfdbd2"
+ColorActiveTaskBarApp="#3062E4"
+#"black"
+ColorActiveTaskBarAppText="white"
+ColorMinimizedTaskBarApp="#3c3b37"
+ColorMinimizedTaskBarAppText="#7A7A7A"
+ColorActiveWorkspaceButton="#3062E4"
+#"#4AB3E4"
+ColorActiveWorkspaceButtonText="white"
+
+ColorNormalButton="#3c3b37"
+ColorNormalButtonText="#dfdbd2"
+
+ColorListBox="#3c3b37"
+ColorListBoxText="white"
+ColorListBoxSelection="#4AB3E4"
+ColorListBoxSelectionText=white
+
+ColorClock="#3c3b37"
+ColorClockText="#dfdbd2"
+
+ColorToolTip="black"
+ColorToolTipText="white"
+ColorLabel="#3c3b37"
+ColorLabelText="#dfdbd2"
+ColorDialog="#3c3b37"
+
+ColorQuickSwitch="#3c3b37"
+ColorQuickSwitchActive="#4AB3E4"
+ColorQuickSwitchText="#dfdbd2"
+ColorQuickSwitchSelectionText="white"
+
+ColorInput="white"
+ColorInputText="black"
+ColorInputSelection="#4AB3E4"
+ColorInputSelectionText="white"
+
+# Fonts
+TitleFontNameXft="ubuntu:size=11,sans-serif:size=11"
+ActiveTaskBarFontNameXft="ubuntu:size=11,Sans:size=11:bold"
+NormalTaskBarFontNameXft="ubuntu:size=11,Sans:size=11"
+ListBoxFontNameXft = "ubuntu:size=11,Sans:size=11"
+ToolTipFontNameXft = "ubuntu:size=11,Sans:size=11"
+ClockFontNameXft = "ubuntu:size=11,Sans:size=11"
+MenuFontNameXft = "ubuntu:size=12,Sans:size=11"
+StatusFontNameXft = "ubuntu:size=11,Sans:size=11"
+QuickSwitchFontNameXft = "ubuntu:size=11,Sans:size=11"

@@ -1,0 +1,8 @@
+/* XPM */
+static char *taskbuttonactive_xpm[] = {
+"1 2 2 1",
+"0	c #5353E2",
+"1	c #3062E4",
+"0",
+"1"
+};
